@@ -16,9 +16,9 @@ jobs:
         name: Validate
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
             - name: Install Nix
-              uses: nixbuild/nix-quick-install-action@v30
+              uses: nixbuild/nix-quick-install-action@5bb6a3b3abe66fd09bbf250dce8ada94f856a703 # v30
             - name: Install packages
               run: nix develop --command bash -c 'just install'
             - name: Lint
